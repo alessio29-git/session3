@@ -1,0 +1,84 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2em;
+  margin: 20px 0;
+  color: #4A90E2;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Projet Card */
+.projet-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 20px 0;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.projet-card:hover {
+  transform: scale(1.03);
+}
+
+.projet-card h2 {
+  font-size: 1.8em;
+  color: #2C3E50;
+}
+
+.projet-card p {
+  margin: 10px 0;
+}
+
+.projet-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.projet-card p strong {
+  color: #4A90E2;
+}
+
+/* Pagination */
+.pagination {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.page-link {
+  margin: 0 5px;
+  padding: 10px 15px;
+  background-color: #4A90E2;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.page-link:hover {
+  background-color: #357ABD;
+}
+
+.page-link:active {
+  background-color: #2C6FA1;
+}
